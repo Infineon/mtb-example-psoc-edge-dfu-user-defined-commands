@@ -1958,6 +1958,8 @@
                     <Parameters>
                         <Param id="conversionMode" value="true"/>
                         <Param id="debug" value="false"/>
+                        <Param id="setConversionRate" value="0"/>
+                        <Param id="setConversionTime" value="0"/>
                         <Param id="simultaneousSampling" value="false"/>
                     </Parameters>
                 </Personality>
@@ -2487,7 +2489,6 @@
                         <Param id="IntrTxUartNack" value="false"/>
                         <Param id="IntrTxUnderflow" value="false"/>
                         <Param id="IrdaLowPower" value="false"/>
-                        <Param id="IrdaPolarity" value="NON_INVERTING"/>
                         <Param id="MpRxAcceptAddress" value="false"/>
                         <Param id="MpRxAddress" value="0"/>
                         <Param id="MpRxAddressMask" value="255"/>
@@ -2496,6 +2497,7 @@
                         <Param id="ParityType" value="CY_SCB_UART_PARITY_NONE"/>
                         <Param id="RtsPolarity" value="CY_SCB_UART_ACTIVE_LOW"/>
                         <Param id="RtsTriggerLevel" value="63"/>
+                        <Param id="RxPolarity" value="NON_INVERTING"/>
                         <Param id="RxTriggerLevel" value="63"/>
                         <Param id="SmCardRetryOnNack" value="false"/>
                         <Param id="StopBits" value="CY_SCB_UART_STOP_BITS_1"/>
@@ -2541,7 +2543,6 @@
                         <Param id="IntrTxUartNack" value="false"/>
                         <Param id="IntrTxUnderflow" value="false"/>
                         <Param id="IrdaLowPower" value="false"/>
-                        <Param id="IrdaPolarity" value="NON_INVERTING"/>
                         <Param id="MpRxAcceptAddress" value="false"/>
                         <Param id="MpRxAddress" value="0"/>
                         <Param id="MpRxAddressMask" value="255"/>
@@ -2550,6 +2551,7 @@
                         <Param id="ParityType" value="CY_SCB_UART_PARITY_NONE"/>
                         <Param id="RtsPolarity" value="CY_SCB_UART_ACTIVE_LOW"/>
                         <Param id="RtsTriggerLevel" value="63"/>
+                        <Param id="RxPolarity" value="NON_INVERTING"/>
                         <Param id="RxTriggerLevel" value="63"/>
                         <Param id="SmCardRetryOnNack" value="false"/>
                         <Param id="StopBits" value="CY_SCB_UART_STOP_BITS_1"/>
@@ -2565,6 +2567,7 @@
                     </Block>
                     <Parameters>
                         <Param id="DataRate" value="400"/>
+                        <Param id="EnableHwEzMode" value="false"/>
                         <Param id="EnableWakeup" value="false"/>
                         <Param id="NumOfAddr" value="CY_SCB_EZI2C_ONE_ADDRESS"/>
                         <Param id="SlaveAddress1" value="0x24"/>
@@ -2659,10 +2662,6 @@
                     </Block>
                     <Parameters>
                         <Param id="capture_mode" value="CY_SMIF_SEL_NORMAL_SPI"/>
-                        <Param id="device0_sdl_tap" value="CY_SMIF_SDL_8_TAP_DELAY"/>
-                        <Param id="device1_sdl_tap" value="CY_SMIF_SDL_8_TAP_DELAY"/>
-                        <Param id="device2_sdl_tap" value="CY_SMIF_SDL_8_TAP_DELAY"/>
-                        <Param id="device3_sdl_tap" value="CY_SMIF_SDL_8_TAP_DELAY"/>
                         <Param id="inFlash" value="true"/>
                         <Param id="isrAlignment" value="false"/>
                         <Param id="isrCmdOverflow" value="false"/>
@@ -2682,10 +2681,6 @@
                     </Block>
                     <Parameters>
                         <Param id="capture_mode" value="CY_SMIF_SEL_NORMAL_SPI"/>
-                        <Param id="device0_sdl_tap" value="CY_SMIF_SDL_8_TAP_DELAY"/>
-                        <Param id="device1_sdl_tap" value="CY_SMIF_SDL_8_TAP_DELAY"/>
-                        <Param id="device2_sdl_tap" value="CY_SMIF_SDL_8_TAP_DELAY"/>
-                        <Param id="device3_sdl_tap" value="CY_SMIF_SDL_8_TAP_DELAY"/>
                         <Param id="inFlash" value="true"/>
                         <Param id="isrAlignment" value="false"/>
                         <Param id="isrCmdOverflow" value="false"/>
@@ -2730,6 +2725,7 @@
                     <Block location="srss[0].clock[0].hfclk[0]" locked="true"/>
                     <Parameters>
                         <Param id="ClkHfCsv" value="false"/>
+                        <Param id="directSelect" value="false"/>
                         <Param id="divider" value="2"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
@@ -2738,6 +2734,7 @@
                     <Block location="srss[0].clock[0].hfclk[1]" locked="true"/>
                     <Parameters>
                         <Param id="ClkHfCsv" value="false"/>
+                        <Param id="directSelect" value="false"/>
                         <Param id="divider" value="1"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
@@ -2746,6 +2743,7 @@
                     <Block location="srss[0].clock[0].hfclk[2]" locked="true"/>
                     <Parameters>
                         <Param id="ClkHfCsv" value="false"/>
+                        <Param id="directSelect" value="false"/>
                         <Param id="divider" value="1"/>
                         <Param id="sourceClockNumber" value="2"/>
                     </Parameters>
@@ -2754,6 +2752,7 @@
                     <Block location="srss[0].clock[0].hfclk[3]" locked="true"/>
                     <Parameters>
                         <Param id="ClkHfCsv" value="false"/>
+                        <Param id="directSelect" value="false"/>
                         <Param id="divider" value="2"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
@@ -2762,6 +2761,7 @@
                     <Block location="srss[0].clock[0].hfclk[4]" locked="true"/>
                     <Parameters>
                         <Param id="ClkHfCsv" value="false"/>
+                        <Param id="directSelect" value="false"/>
                         <Param id="divider" value="1"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
@@ -2770,6 +2770,7 @@
                     <Block location="srss[0].clock[0].hfclk[5]" locked="true"/>
                     <Parameters>
                         <Param id="ClkHfCsv" value="false"/>
+                        <Param id="directSelect" value="false"/>
                         <Param id="divider" value="2"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
@@ -2778,6 +2779,7 @@
                     <Block location="srss[0].clock[0].hfclk[6]" locked="true"/>
                     <Parameters>
                         <Param id="ClkHfCsv" value="false"/>
+                        <Param id="directSelect" value="false"/>
                         <Param id="divider" value="2"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
@@ -2786,6 +2788,7 @@
                     <Block location="srss[0].clock[0].hfclk[7]" locked="true"/>
                     <Parameters>
                         <Param id="ClkHfCsv" value="false"/>
+                        <Param id="directSelect" value="false"/>
                         <Param id="divider" value="1"/>
                         <Param id="sourceClockNumber" value="1"/>
                     </Parameters>
@@ -2794,6 +2797,7 @@
                     <Block location="srss[0].clock[0].hfclk[8]" locked="true"/>
                     <Parameters>
                         <Param id="ClkHfCsv" value="false"/>
+                        <Param id="directSelect" value="false"/>
                         <Param id="divider" value="8"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
@@ -2802,6 +2806,7 @@
                     <Block location="srss[0].clock[0].hfclk[9]" locked="true"/>
                     <Parameters>
                         <Param id="ClkHfCsv" value="false"/>
+                        <Param id="directSelect" value="false"/>
                         <Param id="divider" value="5"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
@@ -2810,6 +2815,7 @@
                     <Block location="srss[0].clock[0].hfclk[10]" locked="true"/>
                     <Parameters>
                         <Param id="ClkHfCsv" value="false"/>
+                        <Param id="directSelect" value="false"/>
                         <Param id="divider" value="4"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
@@ -2818,6 +2824,7 @@
                     <Block location="srss[0].clock[0].hfclk[11]" locked="true"/>
                     <Parameters>
                         <Param id="ClkHfCsv" value="false"/>
+                        <Param id="directSelect" value="false"/>
                         <Param id="divider" value="2"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
@@ -2826,6 +2833,7 @@
                     <Block location="srss[0].clock[0].hfclk[12]" locked="true"/>
                     <Parameters>
                         <Param id="ClkHfCsv" value="false"/>
+                        <Param id="directSelect" value="false"/>
                         <Param id="divider" value="1"/>
                         <Param id="sourceClockNumber" value="4"/>
                     </Parameters>
@@ -2834,6 +2842,7 @@
                     <Block location="srss[0].clock[0].hfclk[13]" locked="true"/>
                     <Parameters>
                         <Param id="ClkHfCsv" value="false"/>
+                        <Param id="directSelect" value="false"/>
                         <Param id="divider" value="4"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
@@ -2919,7 +2928,6 @@
                     <Parameters>
                         <Param id="accuracyPpm" value="150"/>
                         <Param id="clockPort" value="CY_SYSCLK_WCO_NOT_BYPASSED"/>
-                        <Param id="extOscillator" value="WCO"/>
                     </Parameters>
                 </Personality>
                 <Personality template="mcwdt" version="3.0" instance="mvym-rkCo3g">
@@ -2929,11 +2937,15 @@
                         </Aliases>
                     </Block>
                     <Parameters>
+                        <Param id="C0C1CarryoutConfig" value="false"/>
+                        <Param id="C0C1MatchConfig" value="false"/>
                         <Param id="C0ClearOnMatch" value="FREE_RUNNING"/>
                         <Param id="C0LowerLimit" value="0"/>
                         <Param id="C0LowerLimitMode" value="CY_MCWDT_LOWER_LIMIT_MODE_NOTHING"/>
                         <Param id="C0Match" value="32768"/>
                         <Param id="C0Mode" value="CY_MCWDT_MODE_INT"/>
+                        <Param id="C1C2CarryoutConfig" value="false"/>
+                        <Param id="C1C2MatchConfig" value="false"/>
                         <Param id="C1ClearOnMatch" value="FREE_RUNNING"/>
                         <Param id="C1LowerLimit" value="0"/>
                         <Param id="C1LowerLimitMode" value="CY_MCWDT_LOWER_LIMIT_MODE_NOTHING"/>
@@ -2953,11 +2965,15 @@
                         </Aliases>
                     </Block>
                     <Parameters>
+                        <Param id="C0C1CarryoutConfig" value="false"/>
+                        <Param id="C0C1MatchConfig" value="false"/>
                         <Param id="C0ClearOnMatch" value="FREE_RUNNING"/>
                         <Param id="C0LowerLimit" value="0"/>
                         <Param id="C0LowerLimitMode" value="CY_MCWDT_LOWER_LIMIT_MODE_NOTHING"/>
                         <Param id="C0Match" value="32768"/>
                         <Param id="C0Mode" value="CY_MCWDT_MODE_INT"/>
+                        <Param id="C1C2CarryoutConfig" value="false"/>
+                        <Param id="C1C2MatchConfig" value="false"/>
                         <Param id="C1ClearOnMatch" value="FREE_RUNNING"/>
                         <Param id="C1LowerLimit" value="0"/>
                         <Param id="C1LowerLimitMode" value="CY_MCWDT_LOWER_LIMIT_MODE_NOTHING"/>
@@ -3904,10 +3920,6 @@
                 <Net>
                     <Port name="ioss[0].port[19].pin[1].analog[0]"/>
                     <Port name="srss[0].clock[0].eco[0].eco_out[0]"/>
-                </Net>
-                <Net>
-                    <Port name="ioss[0].port[20].pin[0].digital_inout[0]"/>
-                    <Port name="scb[1].spi_select1[0]"/>
                 </Net>
                 <Net>
                     <Port name="ioss[0].port[21].pin[0].digital_inout[0]"/>
